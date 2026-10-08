@@ -29,6 +29,6 @@ WESAD 손목 센서(ACC·EDA·BVP)로 스트레스 vs 즐거움을 구분하는 
 | exp_personalization.py | 개인 baseline 보정 비교. 평상시(라벨 1) 윈도우의 평균(또는 z-score)으로 각 참가자 값을 보정한 뒤 스트레스 vs 즐거움 분류 성능 비교. 보정은 EDA만 / ACC만 / 전부, 평상시 전체 vs 처음 k개(3, 5, 10)로 비교 | out_exp_personal |
 
 ## 결과 요약
-정리 문서는 노션에 참고 : https://app.notion.com/p/3d5c999edbf580f48709cfdb8a92e015?t=3d90c0007e4f80f1ae5d00a930317588
+정리 문서 : https://app.notion.com/p/3d5c999edbf580f48709cfdb8a92e015?t=3d90c0007e4f80f1ae5d00a930317588
 - 실험 3 (윈도우 길이): 15~60초 사이 성능 차이는 확정하지 못함. 120초는 RF에서만 유의하게 낮음.
 - 실험 4 (개인 보정): EDA를 평상시 평균으로 빼는 보정이 개선되는 방향(LR에서 유의, RF는 확정 못함). ACC 보정은 두 모델에서 성능이 떨어짐.
