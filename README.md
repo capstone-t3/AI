@@ -11,8 +11,9 @@ WESAD 손목 센서(ACC·EDA·BVP)로 스트레스 vs 즐거움을 구분하는 
   S2/S2.pkl 형태로 두면 된다.
 
 ## 실행 순서
-1. `test_load.py` : 피처 추출 (60초 윈도우)
-2. 실험 스크립트 실행 (아래 표)
+1. test_load.py : 피처 추출 (60초 윈도우)
+2. exp1, exp2, exp3_quality_fusion, exp_window_length, exp_personalization 실행
+3. exp_error_analysis.py : 위 실험이 만든 CSV를 입력으로 사용 (exp_personalization 이후에 실행)
 
 ## 파일 설명
 | 파일 | 내용 | 결과 폴더 |
@@ -27,10 +28,9 @@ WESAD 손목 센서(ACC·EDA·BVP)로 스트레스 vs 즐거움을 구분하는 
 | exp_window_length.py | 윈도우 길이 비교 (15/30/60/120초) | out_exp_window |
 | check_bvp.py, check_meta.py | BVP 품질, 메타 점검용 | - |
 | exp_personalization.py | 개인 baseline 보정 비교. 평상시(라벨 1) 윈도우의 평균(또는 z-score)으로 각 참가자 값을 보정한 뒤 스트레스 vs 즐거움 분류 성능 비교. 보정은 EDA만 / ACC만 / 전부, 평상시 전체 vs 처음 k개(3, 5, 10)로 비교 | out_exp_personal |
+| exp_error_analysis.py | 오분류 분석. 보정 없음 / EDA 평상시 평균 보정 / BVP 품질 정책 / 둘 다 결합한 4개 구성에서 미탐·오탐, 참가자별 오류, 윈도우 유형별(움직임, 품질, 라벨 순도) 오류율을 비교. 이전 실험의 출력 CSV를 입력으로 사용 | out_exp_error |
 
 ## 결과 요약
-정리 문서 : https://app.notion.com/p/3d5c999edbf580f48709cfdb8a92e015?t=3d90c0007e4f80f1ae5d00a930317588
-* 실험 1 (모델 비교, ACC+EDA): RF·SVM·LR 사이의 성능 차이는 확정하지 못함. 부스팅 계열은 유의하게 낮음.
-* 실험 2 (신호 조합): ACC가 가장 효율적인 단일 신호. 심박(HR)은 BVP 품질이 좋은 구간에서만 더하는 정책으로 개선되는 방향(RF는 유의, LR은 확정 못함). HRV(rmssd)는 효과 없음.
-* 실험 3 (윈도우 길이): 15~60초 사이 성능 차이는 확정하지 못함. 120초는 RF에서만 유의하게 낮음.
-* 실험 4 (개인 보정): EDA를 평상시 평균으로 빼는 보정이 개선되는 방향(LR에서 유의, RF는 확정 못함). ACC 보정은 두 모델에서 성능이 떨어짐.
+정리 문서는 노션에 참고 : https://app.notion.com/p/3d5c999edbf580f48709cfdb8a92e015?t=3d90c0007e4f80f1ae5d00a930317588
+- 실험 3 (윈도우 길이): 15~60초 사이 성능 차이는 확정하지 못함. 120초는 RF에서만 유의하게 낮음.
+- 실험 4 (개인 보정): EDA를 평상시 평균으로 빼는 보정이 개선되는 방향(LR에서 유의, RF는 확정 못함). ACC 보정은 두 모델에서 성능이 떨어짐.
