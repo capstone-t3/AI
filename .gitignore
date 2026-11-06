@@ -16,3 +16,11 @@ __pycache__/
 
 # 실험 출력 폴더 안의 큰 중간 파일
 out_*/features_*s.csv
+out_normwear/
+
+echo "NormWear/" >> .gitignore
+echo "*.pth" >> .gitignore
+*.pth
+NormWear/
+out_normwear/
+out_nwtest/
