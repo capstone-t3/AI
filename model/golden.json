@@ -1,0 +1,252 @@
+[
+  {
+    "subject": "S11",
+    "window": {
+      "acc_mean": 62.70764595102192,
+      "acc_std": 1.2645378396676796,
+      "acc_max": 88.73556220591607,
+      "eda_mean": 2.5606265208333334,
+      "eda_std": 0.0636587446019756,
+      "eda_slope": -0.000885534526207,
+      "hr_mean": 75.51793153550176,
+      "hr_std": 11.242809131586736
+    },
+    "baseline": {
+      "eda_mean": 3.122728846710526,
+      "eda_std": 0.07107340136651563,
+      "eda_slope": -0.0005126239273387954
+    },
+    "expected": {
+      "prob_stress": 0.05,
+      "alert": false,
+      "threshold": 0.5,
+      "used_hr": true,
+      "baseline_used": "personal"
+    }
+  },
+  {
+    "subject": "S10",
+    "window": {
+      "acc_mean": 63.17135497395839,
+      "acc_std": 0.4612193124149566,
+      "acc_max": 65.91661399070799,
+      "eda_mean": 0.4271643458333333,
+      "eda_std": 0.002557564259779,
+      "eda_slope": -1.847370310248475e-05,
+      "hr_mean": 80.4916475084464,
+      "hr_std": 7.191636184107082
+    },
+    "baseline": {
+      "eda_mean": 0.402603624122807,
+      "eda_std": 0.008230010468169237,
+      "eda_slope": 4.49549498758253e-06
+    },
+    "expected": {
+      "prob_stress": 0.006666666666666667,
+      "alert": false,
+      "threshold": 0.5,
+      "used_hr": true,
+      "baseline_used": "personal"
+    }
+  },
+  {
+    "subject": "S7",
+    "window": {
+      "acc_mean": 62.71721312348541,
+      "acc_std": 0.3237651257387578,
+      "acc_max": 66.15889962809237,
+      "eda_mean": 4.624957675,
+      "eda_std": 0.063995337345995,
+      "eda_slope": -2.954879424990208e-05,
+      "hr_mean": 59.07614431422386,
+      "hr_std": 8.075608293364947
+    },
+    "baseline": {
+      "eda_mean": 4.649949644517544,
+      "eda_std": 0.07737801950945948,
+      "eda_slope": -0.0003838798119896002
+    },
+    "expected": {
+      "prob_stress": 0.02666666666666667,
+      "alert": false,
+      "threshold": 0.5,
+      "used_hr": true,
+      "baseline_used": "personal"
+    }
+  },
+  {
+    "subject": "S7",
+    "window": {
+      "acc_mean": 62.87896001385912,
+      "acc_std": 0.6377304097390353,
+      "acc_max": 65.86349520030045,
+      "eda_mean": 7.1358067875,
+      "eda_std": 0.0711140430710349,
+      "eda_slope": 0.0007005550387159,
+      "hr_mean": 85.15445709532881,
+      "hr_std": 12.322060329948744
+    },
+    "baseline": {
+      "eda_mean": 4.649949644517544,
+      "eda_std": 0.07737801950945948,
+      "eda_slope": -0.0003838798119896002
+    },
+    "expected": {
+      "prob_stress": 0.91,
+      "alert": true,
+      "threshold": 0.5,
+      "used_hr": true,
+      "baseline_used": "personal"
+    }
+  },
+  {
+    "subject": "S15",
+    "window": {
+      "acc_mean": 63.073907380561984,
+      "acc_std": 1.0856159150247982,
+      "acc_max": 74.43789357578571,
+      "eda_mean": 0.5414057,
+      "eda_std": 0.0043749962030459,
+      "eda_slope": 8.86707494921863e-06,
+      "hr_mean": 77.24491110637197,
+      "hr_std": 9.404853873417595
+    },
+    "baseline": {
+      "eda_mean": 0.2826398210526316,
+      "eda_std": 0.009680348402243405,
+      "eda_slope": 4.281600146563677e-06
+    },
+    "expected": {
+      "prob_stress": 0.016666666666666666,
+      "alert": false,
+      "threshold": 0.5,
+      "used_hr": true,
+      "baseline_used": "personal"
+    }
+  },
+  {
+    "subject": "S14",
+    "window": {
+      "acc_mean": 65.7279113761143,
+      "acc_std": 7.478859057391614,
+      "acc_max": 124.1370210694618,
+      "eda_mean": 0.3406006541666667,
+      "eda_std": 0.002802224592694,
+      "eda_slope": -3.461507578256474e-06,
+      "hr_mean": null,
+      "hr_std": null
+    },
+    "baseline": {
+      "eda_mean": 0.28536997763157895,
+      "eda_std": 0.0036453680868732737,
+      "eda_slope": 8.36381616640812e-07
+    },
+    "expected": {
+      "prob_stress": 0.99,
+      "alert": true,
+      "threshold": 0.5,
+      "used_hr": false,
+      "baseline_used": "personal"
+    }
+  },
+  {
+    "subject": "S8",
+    "window": {
+      "acc_mean": 64.64146019978877,
+      "acc_std": 13.90227642890876,
+      "acc_max": 178.19932659805423,
+      "eda_mean": 0.7663247083333332,
+      "eda_std": 0.0362180595912674,
+      "eda_slope": 0.0002332335170749,
+      "hr_mean": null,
+      "hr_std": null
+    },
+    "baseline": {
+      "eda_mean": 0.3268607528508771,
+      "eda_std": 0.008051126952921716,
+      "eda_slope": -7.92373800577518e-05
+    },
+    "expected": {
+      "prob_stress": 1.0,
+      "alert": true,
+      "threshold": 0.5,
+      "used_hr": false,
+      "baseline_used": "personal"
+    }
+  },
+  {
+    "subject": "S11",
+    "window": {
+      "acc_mean": 65.7020813256995,
+      "acc_std": 10.895696259127668,
+      "acc_max": 141.8802311810916,
+      "eda_mean": 2.926892270833333,
+      "eda_std": 0.2066830918660195,
+      "eda_slope": 0.0001866226987447,
+      "hr_mean": null,
+      "hr_std": null
+    },
+    "baseline": {
+      "eda_mean": 3.122728846710526,
+      "eda_std": 0.07107340136651563,
+      "eda_slope": -0.0005126239273387954
+    },
+    "expected": {
+      "prob_stress": 0.9966666666666667,
+      "alert": true,
+      "threshold": 0.5,
+      "used_hr": false,
+      "baseline_used": "personal"
+    }
+  },
+  {
+    "subject": "S16",
+    "window": {
+      "acc_mean": 62.43529583457736,
+      "acc_std": 1.333455991827478,
+      "acc_max": 76.01315675591957,
+      "eda_mean": 2.3888318,
+      "eda_std": 0.0951160954252836,
+      "eda_slope": -0.0013452611937707,
+      "hr_mean": null,
+      "hr_std": null
+    },
+    "baseline": {
+      "eda_mean": 0.2862828328947368,
+      "eda_std": 0.004945834077102943,
+      "eda_slope": -5.500860166614779e-06
+    },
+    "expected": {
+      "prob_stress": 0.9133333333333333,
+      "alert": true,
+      "threshold": 0.5,
+      "used_hr": false,
+      "baseline_used": "personal"
+    }
+  },
+  {
+    "subject": "S11",
+    "window": {
+      "acc_mean": 66.12569943144518,
+      "acc_std": 14.619575194540957,
+      "acc_max": 139.3197760549449,
+      "eda_mean": 3.088408370833333,
+      "eda_std": 0.0829544794873468,
+      "eda_slope": -0.0002781104042604,
+      "hr_mean": null,
+      "hr_std": null
+    },
+    "baseline": {
+      "eda_mean": 3.122728846710526,
+      "eda_std": 0.07107340136651563,
+      "eda_slope": -0.0005126239273387954
+    },
+    "expected": {
+      "prob_stress": 1.0,
+      "alert": true,
+      "threshold": 0.5,
+      "used_hr": false,
+      "baseline_used": "personal"
+    }
+  }
+]
