@@ -1,4 +1,3 @@
-# AI
 # 개인화 생체신호 기반 실시간 스트레스 탐지 AI
 
 ## 1. 프로젝트 개요
@@ -124,22 +123,23 @@ WESAD 참가자 15명을 대상으로 Nested LOSO 평가를 수행하였다.
 
 | 파일명 | 주요 내용 |
 |---|---|
-| `s2_preprocessing.ipynb` | 생체신호 전처리, 특징 추출 및 이상탐지 모델 비교 |
-| `week11_baseline_auto_selection.ipynb` | 정상 데이터 자동 선별 및 개인화 전환 |
-| `population_qualityswitch.ipynb` | Population 모델 개발 |
-| `combined_qualityswitch.ipynb` | Combined 모델 개발 |
-| `personal_qualityswitch.ipynb` | Personal 모델 개발 |
-| `exercise_analysis.ipynb` | 초기 운동 상태 분류 모델 개발 |
-| `exercise_retraining.ipynb` | 운동 상태 분류 모델 개선 및 재학습 |
-| `integrated_model.ipynb` | 스트레스 탐지 및 운동 분류 모델 통합 |
-| `wesad_final_parameter_selection.ipynb` | 최종 모델 파라미터 선정 |
-| `wesad_final_loso_evaluation.ipynb` | WESAD 최종 모델 성능 평가 |
-| `wesad_nested_loso.py` | Nested LOSO 평가 코드 |
-| `wesad_standalone_model_comparison.ipynb` | 단계별 모델 성능 비교 |
-| `aktives_final_population_test.ipynb` | 아동 데이터셋 적용 가능성 검토 |
-| `galaxy_wesad_final_external_evaluation.ipynb` | Galaxy Watch 외부 성능 평가 |
+| [s2_preprocessing.ipynb](s2_preprocessing.ipynb) | 생체신호 전처리, 특징 추출 및 이상탐지 모델 비교 |
+| [week11_baseline_auto_selection.ipynb](week11_baseline_auto_selection.ipynb) | 정상 데이터 자동 선별 및 개인화 전환 |
+| [population_qualityswitch.ipynb](population_qualityswitch.ipynb) | Population 모델 개발 |
+| [combined_qualityswitch.ipynb](combined_qualityswitch.ipynb) | Combined 모델 개발 |
+| [personal_qualityswitch.ipynb](personal_qualityswitch.ipynb) | Personal 모델 개발 |
+| [exercise_analysis.ipynb](exercise_analysis.ipynb) | 초기 운동 상태 분류 모델 개발 |
+| [exercise_retraining.ipynb](exercise_retraining.ipynb) | 운동 상태 분류 모델 개선 및 재학습 |
+| [integrated_model.ipynb](integrated_model.ipynb) | 스트레스 탐지 및 운동 분류 모델 통합 |
+| [wesad_final_parameter_selection.ipynb](wesad_final_parameter_selection.ipynb) | 최종 모델 파라미터 선정 |
+| [wesad_final_loso_evaluation.ipynb](wesad_final_loso_evaluation.ipynb) | WESAD 최종 모델 성능 평가 |
+| [wesad_nested_loso.py](wesad_nested_loso.py) | Nested LOSO 평가 코드 |
+| [wesad_standalone_model_comparison.ipynb](wesad_standalone_model_comparison.ipynb) | 단계별 모델 성능 비교 |
+| [aktives_final_population_test.ipynb](aktives_final_population_test.ipynb) | 아동 데이터셋 적용 가능성 검토 |
 
-주요 실험 결과는 `results/` 폴더에 저장되어 있다.
+주요 실험 결과 및 시각화 자료는 각 Jupyter Notebook의 실행 출력에 포함되어 있다.
+
+Galaxy Watch 실측 데이터 평가 결과는 [results/galaxy_final_evaluation/](results/galaxy_final_evaluation/)에 별도로 정리하였다.
 
 ## 9. 개발 환경
 
@@ -159,4 +159,3 @@ WESAD 참가자 15명을 대상으로 Nested LOSO 평가를 수행하였다.
 - 정상 데이터 자동 선별 과정에서 발생하는 오탐 및 개인화 전환 실패를 개선할 필요가 있다.
 - 실제 대상 아동을 대상으로 한 장기적인 성능 검증이 필요하다.
 
-본 저장소는 AI 모델의 연구·개발 과정과 주요 성능 평가 결과를 정리한 저장소이다. 원본 데이터셋, 개인 생체신호 데이터 및 AI 서버 배포 파일은 포함하지 않는다. 일부 노트북은 별도의 데이터셋, 모델 파일 및 경로 설정이 필요하므로 저장소만으로 전체 실험을 재현할 수는 없다.

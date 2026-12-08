@@ -1,7 +1,0 @@
-﻿weight,stage,baseline_total,baseline_false_alarms,baseline_fpr_pct,stress_total,stress_missed,stress_tpr_pct
-Pop25_Per75,Combined,159,26,16.35,28,1,96.43
-Pop25_Per75,Personal QualitySwitch,21,2,9.52,137,22,83.94
-Pop25_Per75,Population,110,35,31.82,0,0,
-Pop50_Per50,Combined,165,45,27.27,72,4,94.44
-Pop50_Per50,Personal QualitySwitch,15,3,20.0,93,9,90.32
-Pop50_Per50,Population,110,35,31.82,0,0,

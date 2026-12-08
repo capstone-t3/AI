@@ -1,7 +1,0 @@
-stability_group,state,total,anomaly_count,anomaly_rate
-stable,amusement,66,44,66.66666666666666
-stable,baseline,44,14,31.818181818181817
-stable,stress,119,82,68.90756302521008
-unstable,amusement,24,8,33.33333333333333
-unstable,baseline,15,4,26.666666666666668
-unstable,stress,41,25,60.97560975609756

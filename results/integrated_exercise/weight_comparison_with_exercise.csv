@@ -1,3 +1,0 @@
-﻿weight,baseline_fpr_before,baseline_fpr_after,stress_tpr_before,stress_tpr_after,stress_suppressed
-50:50,28.62,22.76,92.12,53.33,64
-75:25,29.66,23.79,90.91,52.12,64

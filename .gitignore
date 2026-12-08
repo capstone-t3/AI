@@ -47,3 +47,9 @@ notebook_paths.txt
 *.zip
 .env
 .env.*
+
+# Local experiment results
+/*.csv
+/auto_collection_loso_results/
+/results/*
+!/results/galaxy_final_evaluation/
