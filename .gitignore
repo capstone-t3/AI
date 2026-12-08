@@ -19,3 +19,31 @@ S17/
 __pycache__/
 .ipynb_checkpoints/
 *.pyc
+# Python environment
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Raw datasets and personal sensor data
+PhysioNet/
+Wearable_Dataset/
+galaxy_data_*/
+galaxy_results/
+
+# Deployment - excluded for now
+deployment/
+deployment_final/
+deployment_backup_*/
+ai_service_final/
+state/
+
+# Temporary files
+result_file_list.txt
+notebook_paths.txt
+*.log
+*.zip
+.env
+.env.*
