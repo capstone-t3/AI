@@ -1,0 +1,13 @@
+
+# Final AI service
+!/ai_service_final/
+!/ai_service_final/deployment_final/
+!/ai_service_final/deployment_final/models/
+!/ai_service_final/deployment_final/models/*.joblib
+!/ai_service_final/models/
+!/ai_service_final/models/final_model.joblib
+
+/ai_service_final/.venv/
+/ai_service_final/state/
+/ai_service_final/legacy_tests/
+/ai_service_final/android/

@@ -1,0 +1,49 @@
+{
+    "stress_detection": {
+        "algorithm": "LOF",
+        "window_sec": 60,
+        "population_stage": [
+            0,
+            4
+        ],
+        "combined_stage": [
+            5,
+            14
+        ],
+        "personal_min_normal_windows": 15,
+        "combined_population_weight": 0.5,
+        "combined_personal_weight": 0.5,
+        "hr_quality_threshold": 0.7,
+        "quality_switch": true,
+        "population_model_file": "population_qualityswitch.joblib",
+        "population_eda_mean_weight": 1.0,
+        "population_base_threshold": 0.0,
+        "population_hr_threshold": 0.3,
+        "combined_personal_eda_mean_weight": 0.75,
+        "personal_eda_mean_weight": 1.0,
+        "personal_hr_weight": 1.0,
+        "normal_collection_margin": 0.0,
+        "min_hr_train": 5,
+        "loo_quantile": 0.95,
+        "quality_column": "bvp_pass_70_min10"
+    },
+    "exercise_detection": {
+        "algorithm": "XGBoost",
+        "quality_switch": true,
+        "hr_quality_threshold": 0.7,
+        "probability_threshold": 0.7,
+        "window_sec": 10,
+        "aggregation_sec": 60,
+        "required_windows": 6,
+        "required_votes": 6,
+        "apply_stage": "Personal QualitySwitch",
+        "training_dataset": "PhysioNet",
+        "training_experiments": [
+            "AEROBIC",
+            "STRESS"
+        ],
+        "acc_sampling_rate": 32,
+        "hr_sampling_rate": 1,
+        "model_file": "exercise_qualityswitch.joblib"
+    }
+}
