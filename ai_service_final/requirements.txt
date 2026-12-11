@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+numpy
+pandas
+joblib
+scikit-learn==1.9.1
+xgboost
+scipy
+
+httpx
